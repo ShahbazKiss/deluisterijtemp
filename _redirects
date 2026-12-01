@@ -1,0 +1,7 @@
+# oude Wix-paden doorsturen naar de homepage
+/aanbod          /             301
+/o-v-e-r-m-i-j    /             301
+/pricing         /             301
+
+# onbekende paden tonen de homepage
+/*               /index.html   200
